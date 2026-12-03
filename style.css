@@ -198,3 +198,28 @@ dialog.sample::backdrop{background:rgba(15,22,42,.75)}
 .workshop .fits{color:var(--muted);font-size:15px;margin-top:auto}
 .workshop .btn{align-self:flex-start}
 @media (max-width:860px){.workshops{grid-template-columns:1fr}}
+/* coaching */
+.pilot{background:linear-gradient(135deg,#fff6dc,#fdeccc);border:1px solid #f3dca0;border-radius:24px;padding:36px clamp(20px,4vw,48px);display:grid;grid-template-columns:1.6fr auto;gap:24px;align-items:center;color:#1f2638}
+.pilot h2{font-size:clamp(24px,3vw,32px);font-weight:600;margin-top:4px}
+.pilot p{margin-top:10px;max-width:62ch}
+.pilot .eyebrow{color:#9a6b00;margin:0}
+.reviews-soon{color:var(--muted);font-size:17px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.reviews:not(:has(.review)){display:none}
+.review{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.review blockquote{margin:0;font-style:italic}
+.review figcaption{font-size:15px;color:var(--muted)}
+.review-note{font-size:13px;color:var(--muted);margin:0}
+.faq{display:grid;gap:12px;max-width:760px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.faq summary{font-weight:800;cursor:pointer;font-size:17px}
+.faq details p{margin:10px 0 0;color:var(--ink)}
+.emergency,.small-print{font-size:14px;color:var(--muted);margin-top:14px}
+.appt-list{margin:0;padding-left:20px;display:grid;gap:4px}
+.bookform .check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:600}
+.bookform .check input{width:auto;margin-top:4px;flex:none}
+.bookform .small-print{grid-column:1/-1;margin:0}
+#book,#faq,#reviews{scroll-margin-top:24px}
+@media (max-width:860px){.pilot,.reviews{grid-template-columns:1fr}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pilot{background:linear-gradient(135deg,#3a3015,#2e2612);border-color:#5a4a1e;color:var(--ink)}:root:not([data-theme="light"]) .pilot .eyebrow{color:var(--star)}}
+nav.top ul{gap:6px 14px}nav.top a.l{font-size:14.5px}
