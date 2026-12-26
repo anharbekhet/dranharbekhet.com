@@ -36,7 +36,7 @@
 <dl><div><dt>For</dt><dd>Kids ages 4 to 10, with their parents</dd></div><div><dt>Length</dt><dd>45 to 60 minutes</dd></div></dl>
 <p>An interactive read-aloud of a Sakinah Stories book, with hand motions, ask-the-kids moments, discussion questions and a take-home printable for every family.</p><p class="fits"><b>Great for:</b> Masjid family nights, Islamic school assemblies, homeschool co-ops, Ramadan and Eid events</p></article><article class="offer"><h3>Parent Workshop</h3>
 <dl><div><dt>For</dt><dd>Parents and teachers</dd></div><div><dt>Length</dt><dd>60 to 90 minutes with Q&amp;A</dd></div></dl>
-<p>Practical, faith-rooted guidance from a counselor, educator and mom of four. Choose <a href="workshops.html#caring-discipline">Caring Discipline, the Sunnah Way</a> (parents of children 0 to 12) or <a href="workshops.html#words-bridges">Words That Build Bridges</a> (families of teens).</p><p class="fits"><b>Great for:</b> Masjid halaqas, parent nights, Islamic school staff training, conferences</p></article><article class="offer"><h3>Girls' Growing-Up Session</h3>
+<p>Practical, faith-rooted guidance from a counselor, educator and mom of four. Choose <a href="workshops.html#begin-with-the-end">Begin with the End: Intentional Parenting for the Muslim Home</a> (parents of children 0 to 12) or <a href="workshops.html#words-bridges">Words That Build Bridges</a> (families of teens).</p><p class="fits"><b>Great for:</b> Masjid halaqas, parent nights, Islamic school staff training, conferences</p></article><article class="offer"><h3>Girls' Growing-Up Session</h3>
 <dl><div><dt>For</dt><dd>Girls ages 9 to 13 and their mothers</dd></div><div><dt>Length</dt><dd>60 to 90 minutes, women only</dd></div></dl>
 <p>A warm, judgment-free session built on the Sarah books. Body changes, first periods, worship and haya, with plenty of time for anonymous questions.</p><p class="fits"><b>Great for:</b> Islamic schools, masjid sisters' programs, homeschool groups</p></article><article class="offer"><h3>Classroom Visit</h3>
 <dl><div><dt>For</dt><dd>Pre-K to grade 5</dd></div><div><dt>Length</dt><dd>30 to 45 minutes per class</dd></div></dl>
@@ -60,7 +60,7 @@
 <label for="bf-org">School, masjid or group<input id="bf-org" name="Organization"></label>
 <label for="bf-email">Your email<input id="bf-email" name="Email" type="email" required></label>
 <label for="bf-type">What would you like?<select id="bf-type" name="Session">
-<option>Story Night</option><option value="Caring Discipline, the Sunnah Way">Workshop: Caring Discipline, the Sunnah Way</option><option value="Words That Build Bridges">Workshop: Words That Build Bridges</option><option>Parent Workshop (other topic)</option><option>Girls' Growing-Up Session</option><option>Classroom Visit</option><option>Not sure yet</option></select></label>
+<option>Story Night</option><option value="Begin with the End">Workshop: Begin with the End</option><option value="Words That Build Bridges">Workshop: Words That Build Bridges</option><option>Parent Workshop (other topic)</option><option>Girls' Growing-Up Session</option><option>Classroom Visit</option><option>Not sure yet</option></select></label>
 <label for="bf-date">Preferred date<input id="bf-date" name="Preferred date" type="date"></label>
 <label for="bf-where">City, or online<input id="bf-where" name="Location"></label>
 <label for="bf-size">About how many people, and what ages?<input id="bf-size" name="Audience"></label>
@@ -70,7 +70,7 @@
 </div></div></section>
 <script>
 var wsq = new URLSearchParams(location.search).get("workshop");
-var wsmap = {"caring-discipline": "Caring Discipline, the Sunnah Way", "words-bridges": "Words That Build Bridges"};
+var wsmap = {"begin-with-the-end": "Begin with the End", "caring-discipline": "Begin with the End", "words-bridges": "Words That Build Bridges"};
 if (wsmap[wsq]) document.getElementById("bf-type").value = wsmap[wsq];
 document.getElementById("bookform").addEventListener("submit", function (e) {
   e.preventDefault();
